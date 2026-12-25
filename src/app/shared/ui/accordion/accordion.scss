@@ -1,0 +1,61 @@
+.ui-accordion {
+  width: min(640px, 100%);
+  font-family: var(--ui-font-family);
+  color: var(--ui-color-neutral-900);
+}
+
+.ui-accordion__item {
+  border-bottom: 1px solid var(--ui-color-neutral-300);
+}
+
+.ui-accordion__heading {
+  margin: 0;
+}
+
+.ui-accordion__trigger {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  border: 0;
+  background: transparent;
+  padding: var(--ui-spacing-4) 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ui-accordion__trigger:disabled {
+  color: var(--ui-color-neutral-500);
+  cursor: not-allowed;
+}
+
+.ui-accordion__trigger:focus-visible {
+  outline: 2px solid var(--ui-color-primary);
+  outline-offset: 4px;
+}
+
+.ui-accordion__icon {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 150ms ease;
+}
+
+.ui-accordion__trigger[aria-expanded="true"] .ui-accordion__icon {
+  transform: rotate(225deg);
+}
+
+.ui-accordion__content {
+  color: var(--ui-color-neutral-500);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.ui-accordion__content:not([hidden]) > div {
+  padding-bottom: var(--ui-spacing-4);
+}

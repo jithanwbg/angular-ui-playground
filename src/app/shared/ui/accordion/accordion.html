@@ -1,0 +1,26 @@
+<div class="ui-accordion">
+  @for (item of items; track $index; let index = $index) {
+    <section class="ui-accordion__item">
+      <h3 class="ui-accordion__heading">
+        <button
+          class="ui-accordion__trigger"
+          type="button"
+          [id]="'ui-accordion-trigger-' + index"
+          [disabled]="item.disabled"
+          [attr.aria-expanded]="isOpen(index)"
+          [attr.aria-controls]="'ui-accordion-content-' + index"
+          (click)="toggle(index)">
+          <span>{{ item.title }}</span>
+          <span class="ui-accordion__icon" aria-hidden="true"></span>
+        </button>
+      </h3>
+      <div
+        class="ui-accordion__content"
+        [id]="'ui-accordion-content-' + index"
+        [attr.aria-labelledby]="'ui-accordion-trigger-' + index"
+        [hidden]="!isOpen(index)">
+        <div>{{ item.content }}</div>
+      </div>
+    </section>
+  }
+</div>

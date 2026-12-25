@@ -1,0 +1,6 @@
+<label class="ui-field">
+  @if (label) { <span class="ui-field__label">{{ label }}</span> }
+  <input [type]="type" [value]="value" [placeholder]="placeholder" [disabled]="disabled"
+    [attr.aria-invalid]="error" [attr.aria-describedby]="helper ? 'ui-helper' : null" (input)="onInput($event)">
+  @if (helper) { <span id="ui-helper" class="ui-field__helper" [class.ui-field__helper--error]="error">{{ helper }}</span> }
+</label>

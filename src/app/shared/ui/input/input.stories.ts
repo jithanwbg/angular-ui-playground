@@ -1,0 +1,10 @@
+import type { Meta, StoryObj } from '@storybook/angular';
+import { UiInputComponent } from './input';
+const meta: Meta<UiInputComponent>={title:'UI/Input',component:UiInputComponent,tags:['autodocs'],argTypes:{type:{control:'radio',options:['text','email','password']}},parameters:{docs:{description:{component:'Accessible text, email and password input with helper and error states.'}}}};
+export default meta;
+type Story=StoryObj<UiInputComponent>;
+export const Default:Story={args:{label:'Name',placeholder:'Enter a name',type:'text',helper:'Required field'}};
+export const Email:Story={args:{label:'Email',placeholder:'name@example.com',type:'email'}};
+export const Password:Story={args:{label:'Password',type:'password',placeholder:'Password'}};
+export const Error:Story={args:{label:'Email',type:'email',error:true,helper:'Enter a valid email address'}};
+export const Disabled:Story={args:{label:'Disabled',disabled:true,value:'Unavailable'}};

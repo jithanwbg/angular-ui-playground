@@ -1,0 +1,4 @@
+<label class="ui-checkbox" [class.ui-checkbox--disabled]="disabled">
+  <input type="checkbox" [checked]="checked" [disabled]="disabled" (change)="onChange($event)">
+  @if (label) { <span>{{ label }}</span> }
+</label>

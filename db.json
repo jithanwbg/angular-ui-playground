@@ -1,0 +1,264 @@
+{
+  "projects": [
+    {
+      "id": "IBRD-2026-001",
+      "projectName": "National Rural Water Supply Improvement",
+      "country": "India",
+      "sector": "Water Supply",
+      "description": "Improving access to safe drinking water in rural communities.",
+      "proposedLoanAmount": 250000000,
+      "approvedLoanAmount": 0,
+      "currency": "USD",
+      "status": "Under Evaluation",
+      "currentStage": "Project Evaluation",
+      "projectManager": "John Smith",
+      "submissionDate": "2026-11-10",
+      "lastUpdated": "2026-12-05"
+    },
+    {
+      "id": "IBRD-2026-002",
+      "projectName": "Sustainable Urban Transport Project",
+      "country": "India",
+      "sector": "Transport",
+      "description": "Developing sustainable urban transportation infrastructure.",
+      "proposedLoanAmount": 450000000,
+      "approvedLoanAmount": 400000000,
+      "currency": "USD",
+      "status": "Approved",
+      "currentStage": "Loan Processing",
+      "projectManager": "Sarah Johnson",
+      "submissionDate": "2026-10-15",
+      "lastUpdated": "2026-12-01"
+    },
+    {
+      "id": "IBRD-2026-003",
+      "projectName": "Climate Resilient Agriculture",
+      "country": "Bangladesh",
+      "sector": "Agriculture",
+      "description": "Supporting climate-resilient farming practices.",
+      "proposedLoanAmount": 180000000,
+      "approvedLoanAmount": 0,
+      "currency": "USD",
+      "status": "Pending SME Review",
+      "currentStage": "SME Review",
+      "projectManager": "David Wilson",
+      "submissionDate": "2026-11-20",
+      "lastUpdated": "2026-12-04"
+    },
+    {
+      "id": "IBRD-2026-004",
+      "projectName": "Renewable Energy Development",
+      "country": "Indonesia",
+      "sector": "Energy",
+      "description": "Expanding renewable energy infrastructure.",
+      "proposedLoanAmount": 320000000,
+      "approvedLoanAmount": 0,
+      "currency": "USD",
+      "status": "Pending Approval",
+      "currentStage": "Approval",
+      "projectManager": "Michael Brown",
+      "submissionDate": "2026-09-25",
+      "lastUpdated": "2026-12-03"
+    },
+    {
+      "id": "IBRD-2026-005",
+      "projectName": "Healthcare Infrastructure Modernization",
+      "country": "Nepal",
+      "sector": "Health",
+      "description": "Modernizing regional healthcare facilities.",
+      "proposedLoanAmount": 150000000,
+      "approvedLoanAmount": 0,
+      "currency": "USD",
+      "status": "Additional Information Required",
+      "currentStage": "Additional Information",
+      "projectManager": "Emily Davis",
+      "submissionDate": "2026-11-05",
+      "lastUpdated": "2026-12-06"
+    }
+  ],
+  "evaluations": [
+    {
+      "id": 1,
+      "projectId": "IBRD-2026-001",
+      "reviewer": "John Smith",
+      "status": "In Progress",
+      "comments": "Financial feasibility assessment is ongoing."
+    },
+    {
+      "id": 2,
+      "projectId": "IBRD-2026-002",
+      "reviewer": "Sarah Johnson",
+      "status": "Completed",
+      "comments": "Project evaluation completed successfully."
+    }
+  ],
+  "smeReviews": [
+    {
+      "id": 1,
+      "projectId": "IBRD-2026-003",
+      "reviewType": "Environmental Review",
+      "reviewer": "Robert Green",
+      "status": "Pending",
+      "comments": "Environmental impact assessment is required."
+    }
+  ],
+  "additionalInformationRequests": [
+    {
+      "id": 1,
+      "projectId": "IBRD-2026-005",
+      "requestedFrom": "Project Team",
+      "request": "Please submit the updated project feasibility report.",
+      "status": "Pending",
+      "requestedDate": "2026-12-06"
+    }
+  ],
+  "approvals": [
+    {
+      "id": 1,
+      "projectId": "IBRD-2026-004",
+      "approver": "Director",
+      "approvalLevel": "Management Approval",
+      "status": "Pending",
+      "comments": "Awaiting management decision."
+    },
+    {
+      "id": 2,
+      "projectId": "IBRD-2026-002",
+      "approver": "Director",
+      "approvalLevel": "Final Approval",
+      "status": "Approved",
+      "comments": "Approved for further processing."
+    }
+  ],
+  "loans": [
+    {
+      "id": 1,
+      "projectId": "IBRD-2026-002",
+      "loanNumber": "LN-2026-1002",
+      "proposedAmount": 450000000,
+      "approvedAmount": 400000000,
+      "currency": "USD",
+      "status": "Approved"
+    },
+    {
+      "id": 2,
+      "projectId": "IBRD-2026-001",
+      "loanNumber": "LN-2026-1001",
+      "proposedAmount": 250000000,
+      "approvedAmount": 0,
+      "currency": "USD",
+      "status": "Under Evaluation"
+    }
+  ],
+  "documents": [
+    {
+      "id": 1,
+      "projectId": "IBRD-2026-001",
+      "documentName": "Project Proposal.pdf",
+      "documentType": "Project Proposal",
+      "status": "Submitted"
+    },
+    {
+      "id": 2,
+      "projectId": "IBRD-2026-003",
+      "documentName": "Environmental Assessment.pdf",
+      "documentType": "SME Report",
+      "status": "Under Review"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "message": "New project submitted for evaluation.",
+      "projectId": "IBRD-2026-001",
+      "type": "Information",
+      "read": false,
+      "date": "2026-12-05"
+    },
+    {
+      "id": 2,
+      "message": "Additional information requested.",
+      "projectId": "IBRD-2026-005",
+      "type": "Action Required",
+      "read": false,
+      "date": "2026-12-06"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "role": "Administrator",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "John Smith",
+      "email": "john@example.com",
+      "role": "Project Manager",
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Sarah Johnson",
+      "email": "sarah@example.com",
+      "role": "IBRD Reviewer",
+      "status": "Active"
+    },
+    {
+      "id": 4,
+      "name": "Robert Green",
+      "email": "robert@example.com",
+      "role": "SME Reviewer",
+      "status": "Active"
+    }
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "name": "Administrator",
+      "permissions": ["View", "Create", "Edit", "Delete", "Approve"]
+    },
+    {
+      "id": 2,
+      "name": "Project Manager",
+      "permissions": ["View", "Create", "Edit"]
+    },
+    {
+      "id": 3,
+      "name": "IBRD Reviewer",
+      "permissions": ["View", "Edit", "Review"]
+    },
+    {
+      "id": 4,
+      "name": "SME Reviewer",
+      "permissions": ["View", "Review"]
+    },
+    {
+      "id": 5,
+      "name": "Approver",
+      "permissions": ["View", "Approve"]
+    }
+  ],
+  "permissions": [
+    {
+      "id": 1,
+      "role": "Administrator",
+      "module": "All",
+      "canView": true,
+      "canCreate": true,
+      "canEdit": true,
+      "canApprove": true
+    },
+    {
+      "id": 2,
+      "role": "Project Manager",
+      "module": "Projects",
+      "canView": true,
+      "canCreate": true,
+      "canEdit": true,
+      "canApprove": false
+    }
+  ]
+}

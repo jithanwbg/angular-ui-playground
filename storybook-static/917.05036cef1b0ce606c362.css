@@ -1,0 +1,1481 @@
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: local("Poppins"), local("Poppins Regular"), local("Poppins-Regular"), url("/assets/fonts/Poppins/Poppins-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Poppins Light";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300;
+  src: local("Poppins"), local("Poppins Light"), local("Poppins-Light"), url("/assets/fonts/Poppins/Poppins-Light.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Poppins Medium";
+  font-style: normal;
+  font-display: swap;
+  src: local("Poppins Medium"), local("Poppins-Medium"), url("/assets/fonts/Poppins/Poppins-Medium.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Poppins Semibold";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: local("Poppins Semibold"), local("Poppins-Semibold"), local("Poppins-SemiBold"), url("/assets/fonts/Poppins/Poppins-SemiBold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Poppins Bold";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: local("Poppins Bold"), local("Poppins-Bold"), url("/assets/fonts/Poppins/Poppins-Bold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: local("Inter"), local("Inter Regular"), local("Inter-Regular"), url("/assets/fonts/Inter/Inter-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Inter Light";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300;
+  src: local("Inter"), local("Inter Light"), local("Inter-Light"), url("/assets/fonts/Inter/Inter-Light.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Inter Medium";
+  font-style: normal;
+  font-display: swap;
+  src: local("Inter Medium"), local("Inter-Medium"), url("/assets/fonts/Inter/Inter-Medium.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Inter Semibold";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: local("Inter Semibold"), local("Inter-Semibold"), local("Inter-SemiBold"), url("/assets/fonts/Inter/Inter-SemiBold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Inter Bold";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: local("Inter Bold"), local("Inter-Bold"), url("/assets/fonts/Inter/Inter-Bold.ttf") format("truetype");
+}
+@font-face {
+  font-family: Andes;
+  font-display: swap;
+  src: local("Andes"), url("/assets/fonts/andes/304244_1_0.eot"), url("/assets/fonts/andes/304244_1_0.eot?#iefix") format("embedded-opentype"), url("/assets/fonts/andes/304244_1_0.woff2") format("woff2"), url("/assets/fonts/andes/304244_1_0.woff") format("woff"), url("/assets/fonts/andes/304244_1_0.ttf") format("truetype");
+}
+@font-face {
+  font-family: AndesBold;
+  font-display: auto;
+  src: local("AndesBold"), url("/assets/fonts/andes/304244_0_0.eot"), url("/assets/fonts/andes/304244_0_0.eot?#iefix") format("embedded-opentype"), url("/assets/fonts/andes/304244_0_0.woff2") format("woff2"), url("/assets/fonts/andes/304244_0_0.woff") format("woff"), url("/assets/fonts/andes/304244_0_0.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local("Open Sans Regular"), url("/assets/fonts/opensans/OpenSans-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Open Sans Light";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: local("Open Sans Regular"), url("/assets/fonts/opensans/OpenSans-Light.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: local("Open Sans SemiBold"), url("/assets/fonts/opensans/OpenSans-SemiBold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local("Open Sans Bold"), url("/assets/fonts/opensans/OpenSans-Bold.ttf") format("truetype");
+}
+body {
+  font-family: var(--lift-global-font-family-body);
+}
+
+a {
+  color: var(--lift-text-on-light-link-enabled-primary);
+}
+a:hover {
+  color: var(--lift-text-on-light-link-hover);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--lift-global-font-family-heading);
+}
+
+html body.intranet-app {
+  padding-bottom: 307px;
+}
+@media (max-width: 991px) {
+  html body.intranet-app {
+    padding-bottom: 419px;
+  }
+}
+@media (max-width: 767px) {
+  html body.intranet-app {
+    padding-bottom: 0 !important;
+  }
+}
+
+a {
+  color: var(--lift-text-on-light-link-enabled-primary);
+}
+a:hover {
+  color: var(--lift-text-on-light-link-hover);
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+  -webkit-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.42);
+  border-radius: 5px;
+  -webkit-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:vertical {
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #ffffff;
+}
+::-webkit-scrollbar-thumb:vertical:hover {
+  border-left-color: transparent;
+  border-right-color: transparent;
+}
+
+::-webkit-scrollbar-thumb:horizontal {
+  border-top: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+::-webkit-scrollbar-thumb:horizontal:hover {
+  border-top-color: transparent;
+  border-bottom-color: transparent;
+}
+
+.header-tooltips .tooltip-inner {
+  background: #ffffff !important;
+  border-radius: 2px;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 20px;
+  letter-spacing: 0.25px;
+  color: rgba(0, 0, 0, 0.87);
+  border: 0;
+  padding: 1px 8px;
+}
+.header-tooltips.tooltip.bottom {
+  margin-top: -8px;
+}
+.header-tooltips.tooltip.bottom .tooltip-inner {
+  box-shadow: 0 1px 2px #ccc;
+}
+.header-tooltips.tooltip.bottom .tooltip-arrow:before {
+  border-bottom-color: #ffffff !important;
+}
+.header-tooltips.tooltip.top {
+  margin-bottom: -8px;
+}
+.header-tooltips.tooltip.top .tooltip-inner {
+  box-shadow: 0 -1px 2px #ccc;
+}
+.header-tooltips.tooltip.top .tooltip-arrow:before {
+  border-top-color: #ffffff !important;
+}
+.header-tooltips.tooltip.left .tooltip-inner {
+  box-shadow: 0 -1px 2px #ccc;
+}
+.header-tooltips.tooltip.left .tooltip-arrow:before {
+  border-left-color: #ffffff !important;
+}
+.header-tooltips.tooltip.right .tooltip-inner {
+  box-shadow: 0 -1px 2px #ccc;
+}
+.header-tooltips.tooltip.right .tooltip-arrow:before {
+  border-right-color: #ffffff !important;
+}
+
+.lift-error-icon {
+  color: #da1e28;
+}
+
+.warning-text {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.5px;
+  margin-top: 2px;
+}
+.warning-text .lift-warning-icon {
+  color: #000000;
+  font-size: 12px;
+}
+
+.underline-text {
+  text-decoration: underline !important;
+}
+
+.header-popover {
+  background: #ffffff;
+  box-shadow: rgba(0, 0, 0, 0.32) 0px 4px 12px 0px;
+  margin-top: -4px;
+  border: 0;
+  border-radius: 0;
+  max-width: 373px;
+  font-family: var(--lift-global-font-family-body);
+  font-size: 12px;
+  line-height: 20px;
+  letter-spacing: 0.4px;
+}
+@media (min-width: 575px) {
+  .header-popover {
+    width: 373px;
+  }
+}
+@media (max-width: 575px) {
+  .header-popover {
+    max-width: 390px;
+  }
+}
+.header-popover.popover.bottom > .arrow {
+  margin-left: 6px !important;
+}
+.header-popover .popover-body {
+  color: rgba(0, 0, 0, 0.87);
+  padding: 0;
+}
+
+.header-settings .tooltip .tooltip-inner {
+  background: #ffffff !important;
+  border-radius: 2px;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 20px;
+  letter-spacing: 0.25px;
+  color: rgba(0, 0, 0, 0.87);
+  border: 0;
+  padding: 1px 4px 1px 6px;
+}
+.header-settings .tooltip.tooltip.bottom {
+  margin-top: -8px;
+}
+.header-settings .tooltip.tooltip.bottom .tooltip-inner {
+  box-shadow: 0 1px 2px #ccc;
+}
+.header-settings .tooltip.tooltip.bottom .tooltip-arrow:before {
+  border-bottom-color: #ffffff !important;
+}
+.header-settings .tooltip.tooltip.top {
+  margin-bottom: -8px;
+}
+.header-settings .tooltip.tooltip.top .tooltip-inner {
+  box-shadow: 0 -1px 2px #ccc;
+}
+.header-settings .tooltip.tooltip.top .tooltip-arrow:before {
+  border-top-color: #ffffff !important;
+}
+.header-settings .tooltip.tooltip.left .tooltip-inner {
+  box-shadow: 0 -1px 2px #ccc;
+}
+.header-settings .tooltip.tooltip.left .tooltip-arrow:before {
+  border-left-color: #ffffff !important;
+}
+
+.actions-popover {
+  border: none;
+}
+
+.labels-regular .lift-text-btn,
+.labels-regular .form-label {
+  font-weight: 400 !important;
+}
+
+.skipcontentmain {
+  z-index: 999;
+  position: fixed;
+  background-color: #ffffff;
+  padding: 5px 6px;
+  border-radius: 0 3px 3px 0;
+  font-size: 14px;
+  text-decoration: underline !important;
+  top: -40px;
+  z-index: 1001;
+}
+
+.skipcontentmain:focus-visible {
+  top: 0;
+  left: 0;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 1px solid #000000 !important;
+  outline-offset: -1px;
+}
+
+code {
+  color: #880000;
+}
+/* Colors: Primitive */
+:root {
+  /* HEX Color */
+  /* color */
+  --black: #000000;
+  --transparent: #ffffff00;
+  --white: #ffffff;
+  --wireframe: var(--lift-neutral-solid-90);
+  --lift-brand-blue: #009fda;
+  --lift-brand-dark-blue: #002244;
+  --lift-green-10: #f6fef0;
+  --lift-green-20: #edfee2;
+  --lift-green-30: #b8ec93;
+  --lift-green-40: #56c606;
+  --lift-green-50-base: #459e05;
+  --lift-green-60: #388004;
+  --lift-green-70: #234f03;
+  --lift-green-80: #1e4602;
+  --lift-green-90: #163102;
+  --lift-indigo-10: #f5f6ff;
+  --lift-indigo-20: #e3e6fc;
+  --lift-indigo-30: #ced4fd;
+  --lift-indigo-40: #9fa9f7;
+  --lift-indigo-50: #4c5ff0;
+  --lift-indigo-60: #586af3;
+  --lift-indigo-70: #2e43e0;
+  --lift-indigo-80: #2132b0;
+  --lift-indigo-90: #0a1885;
+  --lift-magenta-10: #ffe6f6;
+  --lift-magenta-20: #feaee1;
+  --lift-magenta-30: #fe7cce;
+  --lift-magenta-40: #fd49bb;
+  --lift-magenta-50: #fd1caa;
+  --lift-magenta-60: #de028d;
+  --lift-magenta-70: #ac016d;
+  --lift-magenta-80: #79014d;
+  --lift-magenta-90: #47012d;
+  --lift-neutral-alpha-02-a: #21262c08;
+  --lift-neutral-alpha-04-a: #21262c0d;
+  --lift-neutral-alpha-08-a: #21262c14;
+  --lift-neutral-alpha-16-a: #21262c29;
+  --lift-neutral-alpha-24-a: #21262c3d;
+  --lift-neutral-alpha-42-a: #21262c6b;
+  --lift-neutral-alpha-57-a: #21262c91;
+  --lift-neutral-alpha-65-a: #21262ca6;
+  --lift-neutral-alpha-70-a: #21262cb2;
+  --lift-neutral-alpha-95-a: #21262cf5;
+  --lift-neutral-solid-10: #f9fafb;
+  --lift-neutral-solid-100: #465768;
+  --lift-neutral-solid-110: #35404c;
+  --lift-neutral-solid-120: #21262c;
+  --lift-neutral-solid-20: #edf0f2;
+  --lift-neutral-solid-30: #e1e6ea;
+  --lift-neutral-solid-40: #d8dee4;
+  --lift-neutral-solid-50: #c8d1da;
+  --lift-neutral-solid-60: #bcc7d2;
+  --lift-neutral-solid-70: #abb8c5;
+  --lift-neutral-solid-80: #99abbc;
+  --lift-neutral-solid-90: #576e85;
+  --lift-opacity-black-08-a: #00000014;
+  --lift-opacity-black-16-a: #00000029;
+  --lift-opacity-black-24-a: #0000003d;
+  --lift-opacity-black-48-a: #0000007a;
+  --lift-opacity-black-60-a: #00000099;
+  --lift-opacity-white-05-a: #ffffff0d;
+  --lift-opacity-white-16-a: #ffffff29;
+  --lift-opacity-white-24-a: #ffffff3d;
+  --lift-opacity-white-48-a: #ffffff7a;
+  --lift-opacity-white-60-a: #ffffff99;
+  --lift-opacity-white-75-a: #ffffffbf;
+  --lift-opacity-white-95-a: #fffffff2;
+  --lift-orange-10: #fdebe8;
+  --lift-orange-20: #facfc7;
+  --lift-orange-30: #f5a799;
+  --lift-orange-40: #f77b64;
+  --lift-orange-50: #f44f32;
+  --lift-orange-60: #df3416;
+  --lift-orange-70: #b12911;
+  --lift-orange-80: #821e0d;
+  --lift-orange-90: #541408;
+  --lift-pale-blue-05: #f6fafd;
+  --lift-pale-blue-10: #eaf3fa;
+  --lift-pale-blue-100: #2d7cb9;
+  --lift-pale-blue-110: #0f293e;
+  --lift-pale-blue-20: #e2eff8;
+  --lift-pale-blue-30: #d2e5f4;
+  --lift-pale-blue-40: #c5def1;
+  --lift-pale-blue-50: #b9d7ee;
+  --lift-pale-blue-60: #a9ceea;
+  --lift-pale-blue-70: #98c4e6;
+  --lift-pale-blue-80: #84b9e1;
+  --lift-pale-blue-90: #4695d2;
+  --lift-pale-green-10: #e1f4eb;
+  --lift-pale-green-20: #b5e3ce;
+  --lift-pale-green-30: #59c090;
+  --lift-pale-green-40: #4cbb88;
+  --lift-pale-green-50: #3b9b6f;
+  --lift-pale-green-60: #2d7655;
+  --lift-pale-green-70: #296b4d;
+  --lift-pale-green-80: #235c42;
+  --lift-pale-green-90: #1f513a;
+  --lift-primary-blue-alpha-60-a: #0b4dd1b2;
+  --lift-primary-blue-solid-10: #f6f9fd;
+  --lift-primary-blue-solid-100: #0f3072;
+  --lift-primary-blue-solid-110: #132853;
+  --lift-primary-blue-solid-120: #021a3b;
+  --lift-primary-blue-solid-20: #e5ecfb;
+  --lift-primary-blue-solid-30: #d2dff9;
+  --lift-primary-blue-solid-40: #c4d5f8;
+  --lift-primary-blue-solid-50: #a3bff5;
+  --lift-primary-blue-solid-60: #3e7bf4;
+  --lift-primary-blue-solid-70: #0b4dd1;
+  --lift-primary-blue-solid-80: #0746c5;
+  --lift-primary-blue-solid-90: #0d3ea1;
+  --lift-purple-10: #f1e1ff;
+  --lift-purple-20: #e5c7ff;
+  --lift-purple-30: #cd95fe;
+  --lift-purple-40: #c17cfe;
+  --lift-purple-50: #b25dfe;
+  --lift-purple-60: #763ba9;
+  --lift-purple-70: #5c01ac;
+  --lift-purple-80: #410179;
+  --lift-purple-90: #260147;
+  --lift-red-10: #fff0f0;
+  --lift-red-20: #fecccd;
+  --lift-red-30: #feb3b4;
+  --lift-red-40: #fd7476;
+  --lift-red-50: #fd4c4f;
+  --lift-red-60: #c71518;
+  --lift-red-70: #a31113;
+  --lift-red-80: #7f0e10;
+  --lift-red-90: #580c0d;
+  --lift-teal-10: #e6fcff;
+  --lift-teal-20: #a9f4fe;
+  --lift-teal-30: #03d7f2;
+  --lift-teal-40: #02aac0;
+  --lift-teal-50: #0298ac;
+  --lift-teal-60: #017d8d;
+  --lift-teal-70: #01707e;
+  --lift-teal-80: #015e6a;
+  --lift-teal-90: #01505b;
+  --lift-yellow-10: #fffaee;
+  --lift-yellow-100: #612705;
+  --lift-yellow-20: #fdf1b4;
+  --lift-yellow-30: #fbe69d;
+  --lift-yellow-40: #f7d887;
+  --lift-yellow-50: #fec367;
+  --lift-yellow-60: #fda835;
+  --lift-yellow-70: #fd9422;
+  --lift-yellow-80: #ff8800;
+  --lift-yellow-90: #e76104;
+}
+
+/* Colors: Accent */
+:root {
+  /* Value */
+  /* color */
+  --lift-accent-blue-10: var(--lift-primary-blue-solid-10);
+  --lift-accent-blue-100: var(--lift-primary-blue-solid-100);
+  --lift-accent-blue-110: var(--lift-primary-blue-solid-110);
+  --lift-accent-blue-120: var(--lift-primary-blue-solid-120);
+  --lift-accent-blue-20: var(--lift-primary-blue-solid-20);
+  --lift-accent-blue-30: var(--lift-primary-blue-solid-30);
+  --lift-accent-blue-40: var(--lift-primary-blue-solid-40);
+  --lift-accent-blue-50: var(--lift-primary-blue-solid-50);
+  --lift-accent-blue-60: var(--lift-primary-blue-solid-60);
+  --lift-accent-blue-70: var(--lift-primary-blue-solid-70);
+  --lift-accent-blue-80: var(--lift-primary-blue-solid-80);
+  --lift-accent-blue-90: var(--lift-primary-blue-solid-90);
+  --lift-accent-green-10: var(--lift-green-10);
+  --lift-accent-green-20: var(--lift-green-20);
+  --lift-accent-green-30: var(--lift-green-30);
+  --lift-accent-green-40: var(--lift-green-40);
+  --lift-accent-green-50: var(--lift-green-50-base);
+  --lift-accent-green-60: var(--lift-green-60);
+  --lift-accent-green-70: var(--lift-green-70);
+  --lift-accent-green-80: var(--lift-green-80);
+  --lift-accent-green-90: var(--lift-green-90);
+  --lift-accent-indigo-10: var(--lift-indigo-10);
+  --lift-accent-indigo-20: var(--lift-indigo-20);
+  --lift-accent-indigo-30: var(--lift-indigo-30);
+  --lift-accent-indigo-40: var(--lift-indigo-40);
+  --lift-accent-indigo-50: var(--lift-indigo-50);
+  --lift-accent-indigo-60: var(--lift-indigo-60);
+  --lift-accent-indigo-70: var(--lift-indigo-70);
+  --lift-accent-indigo-80: var(--lift-indigo-80);
+  --lift-accent-indigo-90: var(--lift-indigo-90);
+  --lift-accent-magenta-10: var(--lift-magenta-10);
+  --lift-accent-magenta-20: var(--lift-magenta-20);
+  --lift-accent-magenta-30: var(--lift-magenta-30);
+  --lift-accent-magenta-40: var(--lift-magenta-40);
+  --lift-accent-magenta-50: var(--lift-magenta-50);
+  --lift-accent-magenta-60: var(--lift-magenta-60);
+  --lift-accent-magenta-70: var(--lift-magenta-70);
+  --lift-accent-magenta-80: var(--lift-magenta-80);
+  --lift-accent-magenta-90: var(--lift-magenta-90);
+  --lift-accent-orange-10: var(--lift-orange-10);
+  --lift-accent-orange-20: var(--lift-orange-20);
+  --lift-accent-orange-30: var(--lift-orange-30);
+  --lift-accent-orange-40: var(--lift-orange-40);
+  --lift-accent-orange-50: var(--lift-orange-50);
+  --lift-accent-orange-60: var(--lift-orange-60);
+  --lift-accent-orange-70: var(--lift-orange-70);
+  --lift-accent-orange-80: var(--lift-orange-80);
+  --lift-accent-orange-90: var(--lift-orange-90);
+  --lift-accent-pale-green-10: var(--lift-pale-green-10);
+  --lift-accent-pale-green-20: var(--lift-pale-green-20);
+  --lift-accent-pale-green-30: var(--lift-pale-green-30);
+  --lift-accent-pale-green-40: var(--lift-pale-green-40);
+  --lift-accent-pale-green-50: var(--lift-pale-green-50);
+  --lift-accent-pale-green-60: var(--lift-pale-green-60);
+  --lift-accent-pale-green-70: var(--lift-pale-green-70);
+  --lift-accent-pale-green-80: var(--lift-pale-green-80);
+  --lift-accent-pale-green-90: var(--lift-pale-green-90);
+  --lift-accent-purple-10: var(--lift-purple-10);
+  --lift-accent-purple-20: var(--lift-purple-20);
+  --lift-accent-purple-30: var(--lift-purple-30);
+  --lift-accent-purple-40: var(--lift-purple-40);
+  --lift-accent-purple-50: var(--lift-purple-50);
+  --lift-accent-purple-60: var(--lift-purple-60);
+  --lift-accent-purple-70: var(--lift-purple-70);
+  --lift-accent-purple-80: var(--lift-purple-80);
+  --lift-accent-purple-90: var(--lift-purple-90);
+  --lift-accent-red-10: var(--lift-red-10);
+  --lift-accent-red-20: var(--lift-red-20);
+  --lift-accent-red-30: var(--lift-red-30);
+  --lift-accent-red-40: var(--lift-red-40);
+  --lift-accent-red-50: var(--lift-red-50);
+  --lift-accent-red-60: var(--lift-red-60);
+  --lift-accent-red-70: var(--lift-red-70);
+  --lift-accent-red-80: var(--lift-red-80);
+  --lift-accent-red-90: var(--lift-red-90);
+  --lift-accent-teal-10: var(--lift-teal-10);
+  --lift-accent-teal-20: var(--lift-teal-20);
+  --lift-accent-teal-30: var(--lift-teal-30);
+  --lift-accent-teal-40: var(--lift-teal-40);
+  --lift-accent-teal-50: var(--lift-teal-50);
+  --lift-accent-teal-60: var(--lift-teal-60);
+  --lift-accent-teal-70: var(--lift-teal-70);
+  --lift-accent-teal-80: var(--lift-teal-80);
+  --lift-accent-teal-90: var(--lift-teal-90);
+  --lift-accent-yellow-10: var(--lift-yellow-10);
+  --lift-accent-yellow-20: var(--lift-yellow-20);
+  --lift-accent-yellow-30: var(--lift-yellow-30);
+  --lift-accent-yellow-40: var(--lift-yellow-40);
+  --lift-accent-yellow-50: var(--lift-yellow-50);
+  --lift-accent-yellow-60: var(--lift-yellow-60);
+  --lift-accent-yellow-70: var(--lift-yellow-70);
+  --lift-accent-yellow-80: var(--lift-yellow-80);
+  --lift-accent-yellow-90: var(--lift-yellow-90);
+}
+
+/* Colors: Semantic */
+:root {
+  /* WBG Blue Horizon */
+  /* color */
+  --lift-background-black: var(--black);
+  --lift-background-white: var(--white);
+  --lift-background-container-primary: var(--lift-domain-primary);
+  --lift-background-container-secondary: var(--lift-domain-secondary);
+  --lift-background-container-transparent: var(
+    --lift-domain-surfaces-transparent
+  );
+  --lift-background-container-white: var(--lift-background-white);
+  --lift-background-container-on-dark-black: var(--lift-background-black);
+  --lift-background-container-on-dark-high: var(
+    --lift-domain-surfaces-dark-high
+  );
+  --lift-background-container-on-dark-low: var(--lift-domain-surfaces-dark-low);
+  --lift-background-container-on-dark-lowest: var(
+    --lift-domain-surfaces-dark-lowest
+  );
+  --lift-background-container-on-dark-medium: var(
+    --lift-domain-surfaces-dark-medium
+  );
+  --lift-background-container-on-dark-regular: var(
+    --lift-domain-surfaces-dark-regular
+  );
+  --lift-background-container-on-dark-link-primary-disable: var(
+    --lift-neutral-solid-10
+  );
+  --lift-background-container-on-dark-link-primary-enabled: var(
+    --lift-background-white
+  );
+  --lift-background-container-on-dark-link-primary-hover: var(
+    --lift-primary-blue-solid-10
+  );
+  --lift-background-container-on-dark-link-primary-pressed: var(
+    --lift-primary-blue-solid-30
+  );
+  --lift-background-container-on-dark-link-secondary-disable: var(
+    --lift-background-white
+  );
+  --lift-background-container-on-dark-link-secondary-enabled: var(
+    --lift-background-white
+  );
+  --lift-background-container-on-dark-link-secondary-hover: var(
+    --lift-primary-blue-solid-10
+  );
+  --lift-background-container-on-dark-link-secondary-pressed: var(
+    --lift-primary-blue-solid-30
+  );
+  --lift-background-container-on-dark-link-secondary-visited: var(
+    --lift-domain-interactive-on-light-visited
+  );
+  --lift-background-container-on-dark-link-tertiary-disabled: var(
+    --lift-background-white
+  );
+  --lift-background-container-on-dark-link-tertiary-enabled: var(
+    --lift-background-white
+  );
+  --lift-background-container-on-dark-link-tertiary-hover: var(
+    --lift-primary-blue-solid-10
+  );
+  --lift-background-container-on-dark-link-tertiary-pressed: var(
+    --lift-primary-blue-solid-30
+  );
+  --lift-background-container-on-dark-link-tertiary-visited: var(
+    --lift-domain-interactive-on-light-visited
+  );
+  --lift-background-container-on-dark-state-disable-default: var(
+    --lift-domain-interactive-on-dark-disable
+  );
+  --lift-background-container-on-dark-state-error-high: var(
+    --lift-domain-states-negative-low
+  );
+  --lift-background-container-on-dark-state-error-low: var(
+    --lift-domain-states-negative-high
+  );
+  --lift-background-container-on-dark-state-information-high: var(
+    --lift-domain-states-informational-low
+  );
+  --lift-background-container-on-dark-state-information-low: var(
+    --lift-domain-states-informational-high
+  );
+  --lift-background-container-on-dark-state-success-high: var(
+    --lift-domain-states-positive-low
+  );
+  --lift-background-container-on-dark-state-success-low: var(
+    --lift-domain-states-positive-high
+  );
+  --lift-background-container-on-dark-state-suggestion-high: var(
+    --lift-domain-states-suggestion-low
+  );
+  --lift-background-container-on-dark-state-suggestion-low: var(
+    --lift-domain-states-suggestion-high
+  );
+  --lift-background-container-on-dark-state-warning-high: var(
+    --lift-domain-states-warning-low
+  );
+  --lift-background-container-on-dark-state-warning-low: var(
+    --lift-domain-states-warning-high
+  );
+  --lift-background-container-on-light-high: var(
+    --lift-domain-surfaces-neutral-high
+  );
+  --lift-background-container-on-light-low: var(
+    --lift-domain-surfaces-neutral-low
+  );
+  --lift-background-container-on-light-lowest: var(
+    --lift-domain-surfaces-neutral-lowest
+  );
+  --lift-background-container-on-light-medium: var(
+    --lift-domain-surfaces-neutral-medium
+  );
+  --lift-background-container-on-light-regular: var(
+    --lift-domain-surfaces-neutral-regular
+  );
+  --lift-background-container-on-light-white: var(--lift-background-white);
+  --lift-background-container-on-light-link-focused: var(
+    --lift-domain-interactive-on-light-focused
+  );
+  --lift-background-container-on-light-link-read-only: var(
+    --lift-domain-interactive-on-light-read-only
+  );
+  --lift-background-container-on-light-link-selected-disable: var(
+    --lift-domain-interactive-on-light-selected-disable
+  );
+  --lift-background-container-on-light-link-primary-disabled: var(
+    --lift-domain-interactive-on-light-disable
+  );
+  --lift-background-container-on-light-link-primary-enabled: var(
+    --lift-domain-interactive-on-light-enabled-primary
+  );
+  --lift-background-container-on-light-link-primary-hover: var(
+    --lift-domain-interactive-on-light-hover
+  );
+  --lift-background-container-on-light-link-primary-pressed: var(
+    --lift-domain-interactive-on-light-pressed
+  );
+  --lift-background-container-on-light-link-primary-visited: var(
+    --lift-domain-interactive-on-light-visited
+  );
+  --lift-background-container-on-light-link-secondary-disabled: var(
+    --lift-background-container-on-light-state-disable-low
+  );
+  --lift-background-container-on-light-link-secondary-enabled: var(
+    --lift-primary-blue-solid-10
+  );
+  --lift-background-container-on-light-link-secondary-hover: var(
+    --lift-primary-blue-solid-20
+  );
+  --lift-background-container-on-light-link-secondary-pressed: var(
+    --lift-primary-blue-solid-20
+  );
+  --lift-background-container-on-light-link-secondary-visited: var(
+    --lift-domain-interactive-on-light-visited
+  );
+  --lift-background-container-on-light-link-tertiary-disabled: var(
+    --lift-background-container-on-light-state-disable-low
+  );
+  --lift-background-container-on-light-link-tertiary-enabled: var(
+    --lift-background-white
+  );
+  --lift-background-container-on-light-link-tertiary-hover: var(
+    --lift-primary-blue-solid-10
+  );
+  --lift-background-container-on-light-link-tertiary-pressed: var(
+    --lift-primary-blue-solid-20
+  );
+  --lift-background-container-on-light-link-tertiary-visited: var(
+    --lift-domain-interactive-on-light-visited
+  );
+  --lift-background-container-on-light-primary-high: var(
+    --lift-primary-blue-solid-120
+  );
+  --lift-background-container-on-light-primary-medium: var(
+    --lift-primary-blue-solid-100
+  );
+  --lift-background-container-on-light-primary-regular: var(
+    --lift-primary-blue-solid-90
+  );
+  --lift-background-container-on-light-state-disable-high: var(
+    --lift-domain-states-disable-high
+  );
+  --lift-background-container-on-light-state-disable-low: var(
+    --lift-domain-states-disable-low
+  );
+  --lift-background-container-on-light-state-error-high: var(
+    --lift-domain-states-negative-medium
+  );
+  --lift-background-container-on-light-state-error-low: var(
+    --lift-domain-states-negative-low
+  );
+  --lift-background-container-on-light-state-information-high: var(
+    --lift-domain-states-informational-high
+  );
+  --lift-background-container-on-light-state-information-low: var(
+    --lift-domain-states-informational-low
+  );
+  --lift-background-container-on-light-state-success-high: var(
+    --lift-domain-states-positive-medium
+  );
+  --lift-background-container-on-light-state-success-low: var(
+    --lift-domain-states-positive-low
+  );
+  --lift-background-container-on-light-state-suggestion-high: var(
+    --lift-domain-states-suggestion-medium
+  );
+  --lift-background-container-on-light-state-suggestion-low: var(
+    --lift-domain-states-suggestion-low
+  );
+  --lift-background-container-on-light-state-warning-high: var(
+    --lift-domain-states-warning-high
+  );
+  --lift-background-container-on-light-state-warning-low: var(
+    --lift-domain-states-warning-low
+  );
+  --lift-background-container-on-light-state-warning-medium: var(
+    --lift-domain-states-warning-medium
+  );
+  --lift-background-container-on-light-state-warning-regular: var(
+    --lift-domain-states-warning-regular
+  );
+  --lift-background-overlay-on-dark-low: var(--lift-opacity-white-16-a);
+  --lift-background-overlay-on-dark-medium: var(--lift-opacity-white-48-a);
+  --lift-background-overlay-on-dark-regular: var(--lift-opacity-white-24-a);
+  --lift-background-overlay-on-light-low: var(--lift-neutral-alpha-08-a);
+  --lift-background-overlay-on-light-lowest: var(--lift-neutral-alpha-04-a);
+  --lift-background-overlay-on-light-medium: var(--lift-neutral-alpha-24-a);
+  --lift-background-overlay-on-light-regular: var(--lift-neutral-alpha-16-a);
+  --lift-background-page-black: var(--black);
+  --lift-background-page-dark: var(--lift-background-container-on-dark-lowest);
+  --lift-background-page-light: var(--lift-domain-surfaces-neutral-lowest);
+  --lift-background-page-white: var(--white);
+  --lift-divider-on-dark-high: var(--lift-opacity-white-60-a);
+  --lift-divider-on-dark-low: var(--lift-opacity-white-24-a);
+  --lift-divider-on-dark-regular: var(--lift-opacity-white-48-a);
+  --lift-divider-on-light-high: var(--lift-neutral-alpha-24-a);
+  --lift-divider-on-light-low: var(--lift-neutral-alpha-08-a);
+  --lift-divider-on-light-regular: var(--lift-neutral-alpha-16-a);
+  --lift-domain-primary: var(--lift-primary-blue-solid-70);
+  --lift-domain-secondary: var(--lift-primary-blue-solid-100);
+  --lift-domain-interactive-on-dark-disable: var(--lift-neutral-solid-50);
+  --lift-domain-interactive-on-dark-enabeled-primary: var(
+    --lift-primary-blue-solid-60
+  );
+  --lift-domain-interactive-on-dark-enabeled-secondary: var(
+    --lift-neutral-solid-10
+  );
+  --lift-domain-interactive-on-dark-focused: var(--lift-primary-blue-solid-80);
+  --lift-domain-interactive-on-dark-hover: var(--lift-primary-blue-solid-40);
+  --lift-domain-interactive-on-dark-pressed: var(--lift-primary-blue-solid-30);
+  --lift-domain-interactive-on-dark-read-only: var(--lift-neutral-solid-70);
+  --lift-domain-interactive-on-dark-visited: var(--lift-purple-40);
+  --lift-domain-interactive-on-light-disable: var(--lift-neutral-solid-30);
+  --lift-domain-interactive-on-light-focused: var(
+    --lift-primary-blue-solid-110
+  );
+  --lift-domain-interactive-on-light-hover: var(--lift-domain-secondary);
+  --lift-domain-interactive-on-light-pressed: var(--lift-primary-blue-solid-90);
+  --lift-domain-interactive-on-light-read-only: var(--lift-neutral-solid-20);
+  --lift-domain-interactive-on-light-selected-disable: var(
+    --lift-primary-blue-alpha-60-a
+  );
+  --lift-domain-interactive-on-light-visited: var(--lift-purple-60);
+  --lift-domain-interactive-on-light-enabled-neutral: var(
+    --lift-neutral-solid-120
+  );
+  --lift-domain-interactive-on-light-enabled-primary: var(
+    --lift-domain-primary
+  );
+  --lift-domain-interactive-on-light-enabled-secondary: var(
+    --lift-primary-blue-solid-60
+  );
+  --lift-domain-states-disable-high: var(--lift-neutral-solid-80);
+  --lift-domain-states-disable-highest: var(--lift-neutral-solid-90);
+  --lift-domain-states-disable-low: var(--lift-neutral-solid-30);
+  --lift-domain-states-disable-medium: var(--lift-neutral-solid-60);
+  --lift-domain-states-disable-regular: var(--lift-neutral-solid-40);
+  --lift-domain-states-informational-high: var(--lift-primary-blue-solid-100);
+  --lift-domain-states-informational-low: var(--lift-primary-blue-solid-10);
+  --lift-domain-states-informational-medium: var(--lift-primary-blue-solid-90);
+  --lift-domain-states-informational-regular: var(--lift-primary-blue-solid-60);
+  --lift-domain-states-negative-high: var(--lift-red-80);
+  --lift-domain-states-negative-low: var(--lift-red-10);
+  --lift-domain-states-negative-medium: var(--lift-red-70);
+  --lift-domain-states-negative-regular: var(--lift-red-60);
+  --lift-domain-states-positive-high: var(--lift-green-70);
+  --lift-domain-states-positive-low: var(--lift-green-10);
+  --lift-domain-states-positive-medium: var(--lift-green-60);
+  --lift-domain-states-positive-regular: var(--lift-green-40);
+  --lift-domain-states-suggestion-high: var(--lift-purple-80);
+  --lift-domain-states-suggestion-low: var(--lift-purple-10);
+  --lift-domain-states-suggestion-medium: var(--lift-purple-60);
+  --lift-domain-states-suggestion-regular: var(--lift-purple-40);
+  --lift-domain-states-warning-high: var(--lift-yellow-100);
+  --lift-domain-states-warning-low: var(--lift-yellow-10);
+  --lift-domain-states-warning-medium: var(--lift-yellow-80);
+  --lift-domain-states-warning-regular: var(--lift-yellow-60);
+  --lift-domain-surfaces-transparent: var(--transparent);
+  --lift-domain-surfaces-dark-high: var(--lift-neutral-solid-90);
+  --lift-domain-surfaces-dark-low: var(--lift-neutral-solid-120);
+  --lift-domain-surfaces-dark-lowest: var(--black);
+  --lift-domain-surfaces-dark-medium: var(--lift-neutral-solid-100);
+  --lift-domain-surfaces-dark-regular: var(--lift-neutral-solid-110);
+  --lift-domain-surfaces-neutral-high: var(--lift-neutral-solid-50);
+  --lift-domain-surfaces-neutral-low: var(--lift-neutral-solid-20);
+  --lift-domain-surfaces-neutral-lowest: var(--lift-neutral-solid-10);
+  --lift-domain-surfaces-neutral-medium: var(--lift-neutral-solid-40);
+  --lift-domain-surfaces-neutral-regular: var(--lift-neutral-solid-30);
+  --lift-domain-surfaces-primary-high: var(--lift-primary-blue-solid-50);
+  --lift-domain-surfaces-primary-low: var(--lift-primary-blue-solid-20);
+  --lift-domain-surfaces-primary-lowest: var(--lift-primary-blue-solid-10);
+  --lift-domain-surfaces-primary-medium: var(--lift-primary-blue-solid-40);
+  --lift-domain-surfaces-primary-regular: var(--lift-primary-blue-solid-30);
+  --lift-effects-shadow-default: var(--lift-neutral-alpha-16-a);
+  --lift-icon-on-dark-default: var(--lift-neutral-solid-10);
+  --lift-icon-on-dark-emphasis: var(--white);
+  --lift-icon-on-dark-primary: var(--lift-primary-blue-solid-60);
+  --lift-icon-on-dark-alpha-default: var(--lift-opacity-white-75-a);
+  --lift-icon-on-dark-alpha-disabled: var(--lift-opacity-white-48-a);
+  --lift-icon-on-dark-alpha-emphasis: var(--white);
+  --lift-icon-on-dark-link-enabled-primary: var(
+    --lift-domain-interactive-on-dark-enabeled-primary
+  );
+  --lift-icon-on-dark-link-enabled-secondary: var(
+    --lift-domain-interactive-on-dark-enabeled-secondary
+  );
+  --lift-icon-on-dark-link-hover: var(--lift-domain-interactive-on-dark-hover);
+  --lift-icon-on-dark-link-pressed: var(
+    --lift-domain-interactive-on-dark-pressed
+  );
+  --lift-icon-on-dark-link-visited: var(
+    --lift-domain-interactive-on-dark-visited
+  );
+  --lift-icon-on-dark-state-disabled: var(--lift-neutral-solid-30);
+  --lift-icon-on-dark-state-error: var(--lift-red-30);
+  --lift-icon-on-dark-state-info: var(--lift-primary-blue-solid-60);
+  --lift-icon-on-dark-state-success: var(--lift-green-40);
+  --lift-icon-on-dark-state-suggest: var(--lift-purple-30);
+  --lift-icon-on-dark-state-warning: var(--lift-yellow-30);
+  --lift-icon-on-light-default: var(--lift-neutral-solid-80);
+  --lift-icon-on-light-emphasis: var(--lift-neutral-solid-100);
+  --lift-icon-on-light-primary: var(--lift-domain-primary);
+  --lift-icon-on-light-secondary: var(--lift-domain-secondary);
+  --lift-icon-on-light-subdued: var(--lift-neutral-solid-60);
+  --lift-icon-on-light-link-enabled: var(
+    --lift-domain-interactive-on-light-enabled-primary
+  );
+  --lift-icon-on-light-link-hover: var(
+    --lift-domain-interactive-on-light-hover
+  );
+  --lift-icon-on-light-link-pressed: var(
+    --lift-domain-interactive-on-light-pressed
+  );
+  --lift-icon-on-light-link-selected-disable: var(
+    --lift-domain-interactive-on-light-selected-disable
+  );
+  --lift-icon-on-light-link-visited: var(
+    --lift-domain-interactive-on-light-visited
+  );
+  --lift-icon-on-light-state-disabled: var(--lift-domain-states-disable-medium);
+  --lift-icon-on-light-state-error: var(--lift-domain-states-negative-regular);
+  --lift-icon-on-light-state-informational: var(
+    --lift-domain-states-informational-high
+  );
+  --lift-icon-on-light-state-success: var(--lift-domain-states-positive-medium);
+  --lift-icon-on-light-state-suggestional: var(
+    --lift-domain-states-suggestion-high
+  );
+  --lift-icon-on-light-state-warning-high: var(
+    --lift-domain-states-warning-high
+  );
+  --lift-icon-on-light-state-warning-inverce: var(--lift-yellow-100);
+  --lift-icon-on-light-state-warning-regular: var(
+    --lift-domain-states-warning-medium
+  );
+  --lift-opacity-black-10: var(--lift-opacity-black-08-a);
+  --lift-opacity-black-20: var(--lift-opacity-black-16-a);
+  --lift-opacity-black-30: var(--lift-opacity-black-24-a);
+  --lift-opacity-black-40: var(--lift-opacity-black-48-a);
+  --lift-opacity-black-50: var(--lift-opacity-black-60-a);
+  --lift-opacity-white-10: var(--lift-opacity-white-05-a);
+  --lift-opacity-white-20: var(--lift-opacity-white-16-a);
+  --lift-opacity-white-30: var(--lift-opacity-white-24-a);
+  --lift-opacity-white-40: var(--lift-opacity-white-48-a);
+  --lift-opacity-white-50: var(--lift-opacity-white-60-a);
+  --lift-opacity-white-60: var(--lift-opacity-white-75-a);
+  --lift-opacity-white-70: var(--lift-opacity-white-95-a);
+  --lift-outline-primary: var(--lift-domain-primary);
+  --lift-outline-transparent: var(--transparent);
+  --lift-outline-white: var(--white);
+  --lift-outline-on-dark-default: var(--lift-neutral-solid-60);
+  --lift-outline-on-dark-dimmed: var(--lift-neutral-solid-100);
+  --lift-outline-on-dark-emphasis: var(--lift-neutral-solid-30);
+  --lift-outline-on-dark-subdued: var(--lift-neutral-solid-90);
+  --lift-outline-on-dark-link-enabled: var(
+    --lift-domain-interactive-on-dark-enabeled-primary
+  );
+  --lift-outline-on-dark-link-focused: var(
+    --lift-domain-interactive-on-light-focused
+  );
+  --lift-outline-on-dark-link-hover: var(
+    --lift-domain-interactive-on-dark-hover
+  );
+  --lift-outline-on-dark-link-visited: var(
+    --lift-domain-interactive-on-dark-visited
+  );
+  --lift-outline-on-dark-state-disable: var(
+    --lift-domain-states-disable-regular
+  );
+  --lift-outline-on-dark-state-error-high: var(
+    --lift-domain-states-negative-low
+  );
+  --lift-outline-on-dark-state-error-low: var(
+    --lift-domain-states-negative-high
+  );
+  --lift-outline-on-dark-state-informational-high: var(
+    --lift-domain-states-informational-low
+  );
+  --lift-outline-on-dark-state-informational-low: var(
+    --lift-domain-states-informational-high
+  );
+  --lift-outline-on-dark-state-success-high: var(
+    --lift-domain-states-positive-low
+  );
+  --lift-outline-on-dark-state-success-low: var(
+    --lift-domain-states-positive-high
+  );
+  --lift-outline-on-dark-state-suggestional-high: var(
+    --lift-domain-states-suggestion-low
+  );
+  --lift-outline-on-dark-state-suggestional-low: var(
+    --lift-domain-states-suggestion-high
+  );
+  --lift-outline-on-dark-state-warning-high: var(
+    --lift-domain-states-warning-low
+  );
+  --lift-outline-on-dark-state-warning-low: var(
+    --lift-domain-states-warning-regular
+  );
+  --lift-outline-on-dark-state-warning-medium: var(
+    --lift-domain-states-warning-medium
+  );
+  --lift-outline-on-light-high: var(--lift-neutral-solid-90);
+  --lift-outline-on-light-low: var(--lift-neutral-solid-40);
+  --lift-outline-on-light-lowest: var(--lift-neutral-solid-30);
+  --lift-outline-on-light-medium: var(--lift-neutral-solid-70);
+  --lift-outline-on-light-regular: var(--lift-neutral-solid-50);
+  --lift-outline-on-light-link-enabled: var(
+    --lift-domain-interactive-on-light-enabled-primary
+  );
+  --lift-outline-on-light-link-focused: var(
+    --lift-domain-interactive-on-light-focused
+  );
+  --lift-outline-on-light-link-hover: var(
+    --lift-domain-interactive-on-light-hover
+  );
+  --lift-outline-on-light-link-selected: var(
+    --lift-domain-interactive-on-light-pressed
+  );
+  --lift-outline-on-light-link-selected-disable: var(
+    --lift-domain-interactive-on-light-selected-disable
+  );
+  --lift-outline-on-light-link-visited: var(
+    --lift-domain-interactive-on-light-visited
+  );
+  --lift-outline-on-light-state-disable-high: var(
+    --lift-domain-states-disable-medium
+  );
+  --lift-outline-on-light-state-disable-low: var(
+    --lift-domain-states-disable-regular
+  );
+  --lift-outline-on-light-state-error-high: var(
+    --lift-domain-states-negative-regular
+  );
+  --lift-outline-on-light-state-error-low: var(
+    --lift-domain-states-negative-low
+  );
+  --lift-outline-on-light-state-info-high: var(
+    --lift-domain-states-informational-medium
+  );
+  --lift-outline-on-light-state-info-low: var(
+    --lift-domain-states-informational-regular
+  );
+  --lift-outline-on-light-state-success-high: var(
+    --lift-domain-states-positive-medium
+  );
+  --lift-outline-on-light-state-success-low: var(
+    --lift-domain-states-positive-low
+  );
+  --lift-outline-on-light-state-suggest-high: var(
+    --lift-domain-states-suggestion-medium
+  );
+  --lift-outline-on-light-state-suggest-low: var(
+    --lift-domain-states-suggestion-regular
+  );
+  --lift-outline-on-light-state-warning-high: var(
+    --lift-domain-states-warning-medium
+  );
+  --lift-outline-on-light-state-warning-low: var(
+    --lift-domain-states-warning-low
+  );
+  --lift-text-primary: var(--lift-domain-primary);
+  --lift-text-on-dark-default: var(--lift-opacity-white-75-a);
+  --lift-text-on-dark-emphasys: var(--lift-opacity-white-95-a);
+  --lift-text-on-dark-subdued: var(--lift-opacity-white-60-a);
+  --lift-text-on-dark-link-hover: var(--lift-domain-interactive-on-dark-hover);
+  --lift-text-on-dark-link-pressed: var(
+    --lift-domain-interactive-on-dark-pressed
+  );
+  --lift-text-on-dark-link-primary-enabled: var(
+    --lift-domain-interactive-on-dark-enabeled-primary
+  );
+  --lift-text-on-dark-link-secondary: var(
+    --lift-domain-interactive-on-dark-enabeled-secondary
+  );
+  --lift-text-on-dark-link-visited: var(
+    --lift-domain-interactive-on-dark-visited
+  );
+  --lift-text-on-dark-state-disabled: var(--lift-opacity-white-48-a);
+  --lift-text-on-dark-state-error: var(--lift-domain-states-negative-regular);
+  --lift-text-on-dark-state-info: var(
+    --lift-domain-states-informational-regular
+  );
+  --lift-text-on-dark-state-success: var(--lift-domain-states-positive-regular);
+  --lift-text-on-dark-state-suggest: var(
+    --lift-domain-states-suggestion-regular
+  );
+  --lift-text-on-dark-state-warning: var(--lift-domain-states-warning-regular);
+  --lift-text-on-light-default: var(--lift-neutral-solid-110);
+  --lift-text-on-light-emphasis: var(--lift-primary-blue-solid-100);
+  --lift-text-on-light-subdued: var(--lift-neutral-solid-100);
+  --lift-text-on-light-link-hover: var(
+    --lift-domain-interactive-on-light-hover
+  );
+  --lift-text-on-light-link-pressed: var(
+    --lift-domain-interactive-on-light-pressed
+  );
+  --lift-text-on-light-link-selected-disable: var(
+    --lift-domain-interactive-on-light-selected-disable
+  );
+  --lift-text-on-light-link-visited: var(
+    --lift-domain-interactive-on-light-visited
+  );
+  --lift-text-on-light-link-enabled-neutral: var(
+    --lift-domain-interactive-on-light-enabled-neutral
+  );
+  --lift-text-on-light-link-enabled-primary: var(
+    --lift-domain-interactive-on-light-enabled-primary
+  );
+  --lift-text-on-light-link-enabled-secondary: var(
+    --lift-primary-blue-solid-60
+  );
+  --lift-text-on-light-state-disabled: var(--lift-domain-states-disable-medium);
+  --lift-text-on-light-state-error: var(--lift-domain-states-negative-regular);
+  --lift-text-on-light-state-info: var(
+    --lift-domain-states-informational-medium
+  );
+  --lift-text-on-light-state-success: var(--lift-domain-states-positive-medium);
+  --lift-text-on-light-state-suggest: var(
+    --lift-domain-states-suggestion-medium
+  );
+  --lift-text-on-light-state-warning: var(--lift-domain-states-warning-high);
+  --lift-text-on-state-disable-default: var(--lift-domain-states-disable-high);
+  --lift-text-on-state-disable-emphasis: var(
+    --lift-domain-states-disable-highest
+  );
+  --lift-text-on-state-error-default: var(
+    --lift-domain-states-negative-regular
+  );
+  --lift-text-on-state-error-emphasis: var(
+    --lift-domain-states-negative-medium
+  );
+  --lift-text-on-state-info-default: var(
+    --lift-domain-states-informational-medium
+  );
+  --lift-text-on-state-info-emphasis: var(
+    --lift-domain-states-informational-high
+  );
+  --lift-text-on-state-primary-default: var(--lift-primary-blue-solid-10);
+  --lift-text-on-state-primary-empasis: var(--white);
+  --lift-text-on-state-primary-subdued: var(--lift-primary-blue-solid-20);
+  --lift-text-on-state-success-default: var(
+    --lift-domain-states-positive-medium
+  );
+  --lift-text-on-state-success-emphasis: var(
+    --lift-domain-states-positive-high
+  );
+  --lift-text-on-state-suggestional-default: var(
+    --lift-domain-states-suggestion-medium
+  );
+  --lift-text-on-state-suggestional-emphasis: var(
+    --lift-domain-states-suggestion-high
+  );
+  --lift-text-on-state-warning-default: var(
+    --lift-domain-states-warning-medium
+  );
+  --lift-text-on-state-warning-emphasis: var(--lift-domain-states-warning-high);
+}
+
+/* Spacing: Primitive */
+:root {
+  /* Default */
+  /* number */
+  --lift-border-radius-none: 0rem;
+  --lift-border-radius-small: 0.125rem;
+  --lift-border-radius-base: 0.25rem;
+  --lift-border-radius-medium: 0.5rem;
+  --lift-border-radius-large: 1rem;
+  --lift-border-radius-xlarge: 1.5rem;
+  --lift-grid-gutter: 1.5rem;
+  --lift-grid-section-padding: 5rem;
+  --lift-shadows-high-spread: 0rem;
+  --lift-shadows-high-x-position: 0rem;
+  --lift-shadows-high-y-position: 0.3125rem;
+  --lift-shadows-high-blur: 2rem;
+  --lift-shadows-low-spread: 0rem;
+  --lift-shadows-low-x-position: 0rem;
+  --lift-shadows-low-y-position: 0.125rem;
+  --lift-shadows-low-blur: 0.5rem;
+  --lift-shadows-lowest-spread: 0rem;
+  --lift-shadows-lowest-x-position: 0rem;
+  --lift-shadows-lowest-y-position: 0rem;
+  --lift-shadows-lowest-blur: 0.5rem;
+  --lift-shadows-medium-spread: 0rem;
+  --lift-shadows-medium-x-position: 0rem;
+  --lift-shadows-medium-y-position: 0.5rem;
+  --lift-shadows-medium-blur: 1.25rem;
+  --lift-shadows-regular-spread: 0rem;
+  --lift-shadows-regular-x-position: 0rem;
+  --lift-shadows-regular-y-position: 0.25rem;
+  --lift-shadows-regular-blur: 0.75rem;
+  --lift-spacing-none: 0rem;
+  --lift-spacing-xtiny: 0.125rem;
+  --lift-spacing-tiny: 0.25rem;
+  --lift-spacing-xxsmall: 0.5rem;
+  --lift-spacing-xsmall: 0.75rem;
+  --lift-spacing-small: 1rem;
+  --lift-spacing-regular: 1.5rem;
+  --lift-spacing-medium: 2rem;
+  --lift-spacing-large: 2.5rem;
+  --lift-spacing-xlarge: 3rem;
+  --lift-spacing-xxlarge: 4rem;
+  --lift-spacing-huge: 5rem;
+  --lift-spacing-xhuge: 6rem;
+}
+
+/* Typography */
+/********* --------- We removing the REM reference tokens only for Font Weight ------ ***********/
+:root {
+  /* Desktop */
+  /* number */
+  --lift-body-letter-space: 0rem;
+  --lift-body-font-weight-light: var(--lift-global-font-weight-light);
+  --lift-body-font-weight-regular: var(--lift-global-font-weight-regular);
+  --lift-body-font-weight-medium: var(--lift-global-font-weight-medium);
+  --lift-body-font-weight-bold: var(--lift-global-font-weight-semi-bold);
+  --lift-body-text-base-font-size: 1rem;
+  --lift-body-text-large-font-size: 1.5rem;
+  --lift-body-text-medium-font-size: 1.25rem;
+  --lift-body-text-small-font-size: 0.875rem;
+  --lift-body-text-tiny-font-size: 0.75rem;
+  --lift-body-text-xtiny-font-size: 0.625rem;
+  --lift-global-font-weight-light: 300;
+  --lift-global-font-weight-regular: 400;
+  --lift-global-font-weight-medium: 500;
+  --lift-global-font-weight-semi-bold: 600;
+  --lift-global-font-weight-bold: 700;
+  --lift-heading-h1-font-size-small: 2.5rem;
+  --lift-heading-h1-font-size-regular: 3rem;
+  --lift-heading-h1-font-size-medium: 4.5rem;
+  --lift-heading-h1-font-size-large: 5.75rem;
+  --lift-heading-h2-font-size-small: 2rem;
+  --lift-heading-h2-font-size-regular: 2.5rem;
+  --lift-heading-h2-font-size-medium: 3.5rem;
+  --lift-heading-h2-font-size-large: 4.5rem;
+  --lift-heading-h3-font-size-small: 1.5rem;
+  --lift-heading-h3-font-size-regular: 2rem;
+  --lift-heading-h3-font-size-medium: 3rem;
+  --lift-heading-h3-font-size-large: 3.625rem;
+  --lift-heading-h4-font-size-small: 1.25rem;
+  --lift-heading-h4-font-size-regular: 1.5rem;
+  --lift-heading-h4-font-size-medium: 2.25rem;
+  --lift-heading-h4-font-size-large: 2.875rem;
+  --lift-heading-font-weight-light: var(--lift-global-font-weight-light);
+  --lift-heading-font-weight-regular: var(--lift-global-font-weight-regular);
+  --lift-heading-font-weight-heavy: var(--lift-global-font-weight-medium);
+  --lift-label-light: var(--lift-global-font-weight-light);
+  --lift-label-regular: var(--lift-global-font-weight-regular);
+  --lift-label-heavy: var(--lift-global-font-weight-semi-bold);
+  --lift-label-font-size-tiny: 0.75rem;
+  --lift-label-font-size-small: 0.875rem;
+  --lift-label-font-size-base: 1.125rem;
+  --lift-label-font-size-medium: 1.25rem;
+  --lift-label-font-size-large: 1.5rem;
+  --lift-font-awesome: 'Font Awesome 6 Pro'; /*added manually */
+  /* string */
+  /*--lift-global-font-family-body: Inter;
+  --lift-global-font-family-heading: Poppins;
+  --lift-global-font-family-label: Inter;*/
+}
+:root .component-size-large {
+  --lift-button-gap: 0.375rem;
+  --lift-button-v-padding: 0.75rem;
+  --lift-button-border-radius: var(--lift-border-radius-xlarge);
+  --lift-button-h-padding: 2rem;
+  --lift-button-icon-wapper-v-padding: 0.25rem;
+  --lift-button-icon-v-padding: 0.75rem;
+  --lift-button-icon-h-padding: 1rem;
+  --lift-button-icon-size: 1rem;
+  --lift-button-label-v-padding: 0rem;
+  --lift-button-label-letter-spacing: 0.0156rem;
+  --lift-button-label-font-size: 1rem;
+  --lift-button-label-line-height: 1.5rem;
+  --lift-button-label-font-weight: 600;
+}
+
+:root .component-size-regular,
+:root {
+  --lift-button-gap: 0.375rem;
+  --lift-button-v-padding: 0.5rem;
+  --lift-button-border-radius: var(--lift-border-radius-xlarge);
+  --lift-button-h-padding: 1.5rem;
+  --lift-button-icon-wapper-v-padding: 0.3125rem;
+  --lift-button-icon-v-padding: 0.5rem;
+  --lift-button-icon-h-padding: 0.8125rem;
+  --lift-button-icon-size: 0.875rem;
+  --lift-button-label-v-padding: 0rem;
+  --lift-button-label-letter-spacing: 0.0156rem;
+  --lift-button-label-font-size: 0.875rem;
+  --lift-button-label-line-height: 1.5rem;
+  --lift-button-label-font-weight: 600;
+}
+
+:root .component-size-small,
+:root .lift-switch-group .sm {
+  --lift-button-gap: 0.25rem;
+  --lift-button-v-padding: 0.375rem;
+  --lift-button-h-padding: 1rem;
+  --lift-button-border-radius: var(--lift-border-radius-xlarge);
+  --lift-button-icon-wapper-v-padding: 0.25rem;
+  --lift-button-icon-v-padding: 0.375rem;
+  --lift-button-icon-h-padding: 0.625rem;
+  --lift-button-icon-size: 0.75rem;
+  --lift-button-label-v-padding: 0rem;
+  --lift-button-label-letter-spacing: 0.0312rem;
+  --lift-button-label-font-size: 0.8125rem;
+  --lift-button-label-line-height: 1.25rem;
+  --lift-button-label-font-weight: 600;
+}
+:root .component-size-large {
+  --lift-input-field-field-placeholder-v-paddding: 0.125rem;
+  --lift-input-field-field-right-icon-v-gap: 0.125rem;
+  --lift-input-field-field-border-radius: var(--lift-border-radius-base);
+  --lift-input-field-field-h-gap: 0.5rem;
+  --lift-input-field-field-v-padding: 0.875rem;
+  --lift-input-field-field-h-padding-left: 1rem;
+  --lift-input-field-field-h-padding-right: 1rem;
+  --lift-input-field-field-xmark-icon-size: 1rem;
+  --lift-input-field-field-icon-size: 1.25rem;
+  --lift-input-field-label-letter-spacing: 0rem;
+  --lift-input-field-label-gap: 0.5rem;
+  --lift-input-field-label-font-size: 1rem;
+  --lift-input-field-label-line-height: 1rem;
+  --lift-input-field-label-font-weight: var(--lift-global-font-weight-medium);
+  --lift-input-field-placeholder-numeric-letter-spacing: 0rem;
+  --lift-input-field-placeholder-numeric-font-size: 1.125rem;
+  --lift-input-field-placeholder-numeric-line-height: 1.125rem;
+  --lift-input-field-placeholder-numeric-font-weight: 600;
+  --lift-input-field-placeholder-text-field-font-size: 0.0156rem;
+  --lift-input-field-placeholder-text-field-letter-spacing: 0.0156rem;
+  --lift-input-field-placeholder-text-field-line-height: 1.25rem;
+  --lift-input-field-placeholder-text-field-font-weight: 400;
+  --lift-input-field-typeahead-tags-v-padding: 0.5rem;
+}
+
+:root .component-size-regular,
+:root {
+  --lift-input-field-field-placeholder-v-paddding: 0.125rem;
+  --lift-input-field-field-right-icon-v-gap: 0.125rem;
+  --lift-input-field-field-border-radius: var(--lift-border-radius-base);
+  --lift-input-field-field-h-gap: 0.5rem;
+  --lift-input-field-field-v-padding: 0.6875rem;
+  --lift-input-field-field-xmark-icon-size: 0.75rem;
+  --lift-input-field-field-h-padding-left: 1rem;
+  --lift-input-field-field-h-padding-right: 1rem;
+  --lift-input-field-field-icon-size: 1rem;
+  --lift-input-field-label-letter-spacing: 0rem;
+  --lift-input-field-label-gap: 0.375rem;
+  --lift-input-field-label-font-size: 0.875rem;
+  --lift-input-field-label-line-height: 1rem;
+  --lift-input-field-label-font-weight: var(--lift-global-font-weight-medium);
+  --lift-input-field-placeholder-numeric-letter-spacing: 0rem;
+  --lift-input-field-placeholder-numeric-font-size: 1rem;
+  --lift-input-field-placeholder-numeric-line-height: 1rem;
+  --lift-input-field-placeholder-numeric-font-weight: 600;
+  --lift-input-field-placeholder-text-field-font-size: 0.0156rem;
+  --lift-input-field-placeholder-text-field-letter-spacing: 0.0156rem;
+  --lift-input-field-placeholder-text-field-line-height: 1.125rem;
+  --lift-input-field-placeholder-text-field-font-weight: 400;
+  --lift-input-field-typeahead-tags-v-padding: 0.5938rem;
+}
+
+:root .component-size-small,
+:root .lift-switch-group .sm {
+  --lift-input-field-field-placeholder-v-paddding: 0.125rem;
+  --lift-input-field-field-right-icon-v-gap: 0.125rem;
+  --lift-input-field-field-border-radius: var(--lift-border-radius-base);
+  --lift-input-field-field-h-gap: 0.375rem;
+  --lift-input-field-field-v-padding: 0.5rem;
+  --lift-input-field-field-h-padding-left: 0.75rem;
+  --lift-input-field-field-h-padding-right: 0.75rem;
+  --lift-input-field-field-icon-size: 0.75rem;
+  --lift-input-field-field-xmark-icon-size: 0.75rem;
+  --lift-input-field-label-letter-spacing: 0.0312rem;
+  --lift-input-field-label-gap: 0.25rem;
+  --lift-input-field-label-font-size: 0.75rem;
+  --lift-input-field-label-line-height: 1rem;
+  --lift-input-field-label-font-weight: var(--lift-global-font-weight-medium);
+  --lift-input-field-placeholder-numeric-letter-spacing: 0rem;
+  --lift-input-field-placeholder-numeric-font-size: 0.875rem;
+  --lift-input-field-placeholder-numeric-line-height: 0.875rem;
+  --lift-input-field-placeholder-numeric-font-weight: 600;
+  --lift-input-field-placeholder-text-field-font-size: 0.0312rem;
+  --lift-input-field-placeholder-text-field-letter-spacing: 0.0312rem;
+  --lift-input-field-placeholder-text-field-line-height: 1rem;
+  --lift-input-field-placeholder-text-field-font-weight: 400;
+  --lift-input-field-typeahead-tags-v-padding: 0.25rem;
+}
+/* Typography */
+/********* --------- We removing the REM reference tokens only for Font Weight ------ ***********/
+:root {
+  /* Desktop */
+  /* number */
+  --lift-body-letter-space: 0rem;
+  --lift-body-font-weight-light: var(--lift-global-font-weight-light);
+  --lift-body-font-weight-regular: var(--lift-global-font-weight-regular);
+  --lift-body-font-weight-medium: var(--lift-global-font-weight-medium);
+  --lift-body-font-weight-bold: var(--lift-global-font-weight-semi-bold);
+  --lift-body-text-base-font-size: 1rem;
+  --lift-body-text-large-font-size: 1.5rem;
+  --lift-body-text-medium-font-size: 1.25rem;
+  --lift-body-text-small-font-size: 0.875rem;
+  --lift-body-text-tiny-font-size: 0.75rem;
+  --lift-body-text-xtiny-font-size: 0.625rem;
+  --lift-global-font-weight-light: 300;
+  --lift-global-font-weight-regular: 400;
+  --lift-global-font-weight-medium: 500;
+  --lift-global-font-weight-semi-bold: 600;
+  --lift-global-font-weight-bold: 700;
+  --lift-heading-h1-font-size-small: 2.5rem;
+  --lift-heading-h1-font-size-regular: 3rem;
+  --lift-heading-h1-font-size-medium: 4.5rem;
+  --lift-heading-h1-font-size-large: 5.75rem;
+  --lift-heading-h2-font-size-small: 2rem;
+  --lift-heading-h2-font-size-regular: 2.5rem;
+  --lift-heading-h2-font-size-medium: 3.5rem;
+  --lift-heading-h2-font-size-large: 4.5rem;
+  --lift-heading-h3-font-size-small: 1.5rem;
+  --lift-heading-h3-font-size-regular: 2rem;
+  --lift-heading-h3-font-size-medium: 3rem;
+  --lift-heading-h3-font-size-large: 3.625rem;
+  --lift-heading-h4-font-size-small: 1.25rem;
+  --lift-heading-h4-font-size-regular: 1.5rem;
+  --lift-heading-h4-font-size-medium: 2.25rem;
+  --lift-heading-h4-font-size-large: 2.875rem;
+  --lift-heading-font-weight-light: var(--lift-global-font-weight-light);
+  --lift-heading-font-weight-regular: var(--lift-global-font-weight-regular);
+  --lift-heading-font-weight-heavy: var(--lift-global-font-weight-medium);
+  --lift-label-light: var(--lift-global-font-weight-light);
+  --lift-label-regular: var(--lift-global-font-weight-regular);
+  --lift-label-heavy: var(--lift-global-font-weight-semi-bold);
+  --lift-label-font-size-tiny: 0.75rem;
+  --lift-label-font-size-small: 0.875rem;
+  --lift-label-font-size-base: 1.125rem;
+  --lift-label-font-size-medium: 1.25rem;
+  --lift-label-font-size-large: 1.5rem;
+  --lift-font-awesome: 'Font Awesome 6 Pro'; /*added manually */
+  /* string */
+  /*--lift-global-font-family-body: Inter;
+  --lift-global-font-family-heading: Poppins;
+  --lift-global-font-family-label: Inter;*/
+}
+
+/*# sourceMappingURL=917.05036cef1b0ce606c362.css.map*/

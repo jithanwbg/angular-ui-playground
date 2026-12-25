@@ -1,0 +1,12 @@
+<div class="ui-typography" [style.text-align]="align" [style.font-weight]="weight">
+  @switch (kind) {
+    @case (1) { <h1><ng-content /></h1> }
+    @case (2) { <h2><ng-content /></h2> }
+    @case (3) { <h3><ng-content /></h3> }
+    @case (4) { <h4><ng-content /></h4> }
+    @case (5) { <h5><ng-content /></h5> }
+    @case (6) { <h6><ng-content /></h6> }
+    @case ('paragraph') { <p><ng-content /></p> }
+    @case ('caption') { <span class="ui-caption"><ng-content /></span> }
+  }
+</div>

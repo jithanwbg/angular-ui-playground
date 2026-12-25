@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "d752024c-da4c-468b-9595-cc3322475e68"
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -25,7 +26,13 @@
               }
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.css",
+              "src/app/shared/ui/styles/design-tokens.css",
+              "node_modules/@lift/core/assets/main.scss",
+              "node_modules/@lift/core/assets/lift-tokens/lift-tokens.scss",
+              "node_modules/@lift/core/assets/lift-tokens/lift-button.scss",
+              "node_modules/@lift/core/assets/lift-tokens/lift-input.scss",
+              "node_modules/@lift/core/assets/lift-tokens/lift-typography.scss"
             ]
           },
           "configurations": {
@@ -66,6 +73,48 @@
         },
         "test": {
           "builder": "@angular/build:unit-test"
+        },
+        "storybook": {
+          "builder": "@storybook/angular:start-storybook",
+          "options": {
+            "browserTarget": "wbg-frontend:build:development",
+            "configDir": ".storybook",
+            "tsConfig": "tsconfig.storybook.json",
+            "port": 6006,
+            "styles": [
+              "src/styles.css",
+              "src/app/shared/ui/styles/design-tokens.css",
+              "node_modules/@lift/core/assets/main.scss",
+              "node_modules/@lift/core/assets/lift-tokens/lift-tokens.scss",
+              "node_modules/@lift/core/assets/lift-tokens/lift-button.scss",
+              "node_modules/@lift/core/assets/lift-tokens/lift-input.scss",
+              "node_modules/@lift/core/assets/lift-tokens/lift-typography.scss",
+              ".storybook/tailwind.output.css",
+              ".storybook/preview.css"
+            ],
+            "compodoc": false
+          }
+        },
+        "build-storybook": {
+          "builder": "@storybook/angular:build-storybook",
+          "options": {
+            "browserTarget": "wbg-frontend:build:development",
+            "configDir": ".storybook",
+            "tsConfig": "tsconfig.storybook.json",
+            "outputDir": "storybook-static",
+            "styles": [
+              "src/styles.css",
+              "src/app/shared/ui/styles/design-tokens.css",
+              "node_modules/@lift/core/assets/main.scss",
+              "node_modules/@lift/core/assets/lift-tokens/lift-tokens.scss",
+              "node_modules/@lift/core/assets/lift-tokens/lift-button.scss",
+              "node_modules/@lift/core/assets/lift-tokens/lift-input.scss",
+              "node_modules/@lift/core/assets/lift-tokens/lift-typography.scss",
+              ".storybook/tailwind.output.css",
+              ".storybook/preview.css"
+            ],
+            "compodoc": false
+          }
         }
       }
     }

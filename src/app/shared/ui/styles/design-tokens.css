@@ -1,0 +1,23 @@
+:root {
+  --ui-color-primary: #12355b;
+  --ui-color-primary-hover: #1d5e91;
+  --ui-color-secondary: #64748b;
+  --ui-color-success: #198754;
+  --ui-color-warning: #d97706;
+  --ui-color-error: #dc3545;
+  --ui-color-info: #0dcaf0;
+  --ui-color-neutral-50: #f8fafc;
+  --ui-color-neutral-100: #f1f5f9;
+  --ui-color-neutral-300: #cbd5e1;
+  --ui-color-neutral-500: #64748b;
+  --ui-color-neutral-900: #0f172a;
+  --ui-font-family: "Public Sans", "Noto Sans", sans-serif;
+  --ui-spacing-1: 0.25rem;
+  --ui-spacing-2: 0.5rem;
+  --ui-spacing-3: 0.75rem;
+  --ui-spacing-4: 1rem;
+  --ui-radius-small: 4px;
+  --ui-radius-medium: 8px;
+  --ui-shadow-low: 0 2px 8px rgb(15 23 42 / 10%);
+  --ui-shadow-medium: 0 8px 24px rgb(15 23 42 / 16%);
+}

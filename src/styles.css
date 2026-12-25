@@ -1,3 +1,83 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap');
 
-@import 'tailwindcss';
+:root {
+  color-scheme: light;
+  --lift-global-font-family-body: "Public Sans", "Noto Sans", sans-serif;
+  --lift-global-font-family-heading: "Public Sans", "Noto Sans", sans-serif;
+  --lift-global-font-family-label: "Public Sans", "Noto Sans", sans-serif;
+  --lift-color-brand-primary: #12355b;
+  --lift-color-brand-primary-hover: #1d5e91;
+  --lift-color-brand-accent: #0071bc;
+  --lift-color-text-primary: #1f2e3d;
+  --lift-color-text-secondary: #637386;
+  --lift-color-border: #dce4eb;
+  --lift-color-canvas: #f4f7fa;
+  --lift-color-surface: #ffffff;
+  --lift-radius-small: 4px;
+  --lift-radius-medium: 7px;
+  --lift-shadow-card: 0 2px 8px rgb(21 49 75 / 6%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--lift-color-canvas);
+  color: var(--lift-color-text-primary);
+  font-family: "Public Sans", "Noto Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+lift-card > .lift-card {
+  border: 1px solid var(--lift-outline-on-light-lowest, #dce4eb);
+  border-radius: var(--lift-border-radius-base, 7px);
+  background: var(--lift-background-container-on-light-lowest, #fff);
+  box-shadow:
+    var(--lift-shadows-low-x-position, 0)
+    var(--lift-shadows-low-y-position, 2px)
+    var(--lift-shadows-low-blur, 6px)
+    var(--lift-shadows-low-spread, 0)
+    var(--lift-effects-shadow-default, rgb(21 49 75 / 8%));
+}
+
+lift-card.metric-card > .lift-card {
+  padding: 17px 18px;
+}
+
+lift-card.insight-card > .lift-card {
+  padding: 17px;
+}
+
+lift-card.placeholder-card > .lift-card {
+  padding: 22px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid rgb(0 113 188 / 28%);
+  outline-offset: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+}

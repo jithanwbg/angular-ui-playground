@@ -1,0 +1,85 @@
+<section class="dashboard page-wrap" aria-labelledby="dashboard-title">
+  <div class="page-heading">
+    <div>
+      <p class="eyebrow">PORTFOLIO OVERVIEW</p>
+      <h1 id="dashboard-title">Operations dashboard</h1>
+      <p class="page-description">
+        Monitor development proposals, reviews and financing activity across the project lifecycle.
+      </p>
+    </div>
+    <lift-button
+      [text]="'New project'"
+      [type]="$any('primary')"
+      [state]="$any('enabled')"
+      [size]="$any('default')"
+      routerLink="/project-creation"
+    />
+  </div>
+
+  @if (isLoading()) {
+    <div class="dashboard-state" role="status">
+      <span class="material-symbols-outlined" aria-hidden="true">progress_activity</span>
+      <p>Loading portfolio data…</p>
+    </div>
+  } @else if (errorMessage()) {
+    <div class="dashboard-state dashboard-state--error" role="alert">
+      <span class="material-symbols-outlined" aria-hidden="true">cloud_off</span>
+      <p>{{ errorMessage() }}</p>
+      <button class="retry-button" type="button" (click)="loadProjects()">Retry</button>
+    </div>
+  } @else if (projects().length === 0) {
+    <div class="dashboard-state">
+      <span class="material-symbols-outlined" aria-hidden="true">folder_open</span>
+      <h2>No projects yet</h2>
+      <p>Projects will appear here after they are submitted.</p>
+      <lift-button
+        [text]="'Create a project'"
+        [type]="$any('primary')"
+        [state]="$any('enabled')"
+        routerLink="/project-creation"
+      />
+    </div>
+  } @else {
+    <section class="metrics-grid" aria-label="Portfolio key performance indicators">
+      @for (metric of metrics(); track metric.label) {
+        <lift-card class="metric-card">
+          <div class="metric-heading">
+            <span>{{ metric.label }}</span>
+            <span class="material-symbols-outlined metric-icon" aria-hidden="true">{{ metric.icon }}</span>
+          </div>
+          <p class="metric-value">{{ metric.value }}</p>
+          <p class="metric-note">{{ metric.detail }}</p>
+        </lift-card>
+      }
+    </section>
+
+    <div class="section-heading">
+      <div>
+        <h2>Portfolio insights</h2>
+        <p>At-a-glance trends across the active project portfolio.</p>
+      </div>
+    </div>
+
+    <div class="insights-grid">
+      @for (panel of panels(); track panel.title) {
+        <lift-card class="insight-card">
+          <div class="insight-heading">
+            <div>
+              <h3>{{ panel.title }}</h3>
+              <p>{{ panel.description }}</p>
+            </div>
+            <span class="material-symbols-outlined insight-icon" aria-hidden="true">{{ panel.icon }}</span>
+          </div>
+          @if (panel.hasData) {
+            <app-dashboard-chart [config]="panel.config" [label]="panel.title + ' chart'" />
+          } @else {
+            <div class="chart-empty-state">
+              <span class="material-symbols-outlined" aria-hidden="true">insert_chart</span>
+              <p>No data is available for this chart.</p>
+            </div>
+          }
+        </lift-card>
+      }
+    </div>
+  }
+</section>

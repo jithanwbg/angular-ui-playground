@@ -1,0 +1,5 @@
+<article class="ui-card" [class.ui-card--bordered]="bordered" [class.ui-card--shadow-low]="shadow === 'low'" [class.ui-card--shadow-medium]="shadow === 'medium'">
+  <header><ng-content select="[card-header]" /></header>
+  <div class="ui-card__body"><ng-content /></div>
+  <footer><ng-content select="[card-footer]" /></footer>
+</article>

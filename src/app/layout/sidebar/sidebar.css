@@ -1,0 +1,152 @@
+:host {
+  display: block;
+  z-index: 20;
+  width: 258px;
+  flex: 0 0 258px;
+  background: #fff;
+  border-right: 1px solid #dce4eb;
+}
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  height: calc(100vh - 72px);
+  min-height: 590px;
+  flex-direction: column;
+  padding: 20px 14px 14px;
+  overflow-y: auto;
+}
+
+.sidebar-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 3px 11px 20px;
+}
+
+.sidebar-eyebrow {
+  color: #1d5e91;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.09em;
+}
+
+.sidebar-caption {
+  color: #637386;
+  font-size: 12px;
+}
+
+.nav-group {
+  margin-bottom: 17px;
+}
+
+.nav-group h2 {
+  margin: 0 0 7px;
+  padding: 0 11px;
+  color: #8290a0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  position: relative;
+  display: flex;
+  min-height: 39px;
+  align-items: center;
+  gap: 11px;
+  margin: 2px 0;
+  padding: 8px 11px;
+  border-radius: 5px;
+  color: #42566b;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-decoration: none;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  background: #f2f6f9;
+  color: #12355b;
+}
+
+.nav-link--active {
+  background: #eaf3f9;
+  color: #12355b;
+  font-weight: 650;
+}
+
+.nav-link--active::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 3px;
+  height: 26px;
+  border-radius: 0 3px 3px 0;
+  background: #1d5e91;
+  transform: translateY(-50%);
+  content: '';
+}
+
+.nav-icon {
+  flex: 0 0 19px;
+  color: #6b7d8f;
+  font-size: 19px;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+}
+
+.nav-link--active .nav-icon {
+  color: #1d5e91;
+  font-variation-settings: 'FILL' 1, 'wght' 450, 'GRAD' 0, 'opsz' 20;
+}
+
+.sidebar-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding: 14px 10px 4px;
+  border-top: 1px solid #e8edf1;
+  color: #637386;
+  font-size: 10px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #55936f;
+}
+
+@media (max-width: 680px) {
+  :host {
+    position: fixed;
+    top: 64px;
+    bottom: 0;
+    left: 0;
+    width: min(290px, calc(100vw - 52px));
+    transform: translateX(-105%);
+    transition: transform 160ms ease;
+    box-shadow: 8px 0 24px rgb(12 35 58 / 12%);
+  }
+
+  :host(.sidebar--open) {
+    transform: translateX(0);
+  }
+
+  .sidebar {
+    height: 100%;
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :host,
+  .nav-link {
+    transition: none;
+  }
+}
